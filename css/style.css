@@ -1,0 +1,74 @@
+body{
+    background-image: url(..//img/foto4.jpg);
+    font-family:Verdana;
+    color:#ffffff;
+}
+
+/*====================*/
+header{
+  text-align: center; padding:16px 0px 0px;
+}
+header a img{
+  display:block; margin:0 auto;
+}
+/*==================*/
+
+/*===================*/
+#Menucito ul{
+    background:#c3c4c7;
+    list-style:none;
+    margin:8px 0px;
+    padding:8px 0px;
+    text-align:center;
+}
+#Menucito li{
+    display:inline-block;
+    margin:0 6px;
+}
+#Menucito a{
+    text-decoration:none;
+    color:#6B728E;
+    padding:8px 12px;
+}
+nav > li:hover{
+  background-color:red;
+}
+/*====================*/
+/*========================*/
+main{
+  width:10%;
+  margin: 0 auto;
+  padding:0 0 24px;
+}
+/*=================*/
+/*=======================*/
+h1,h2,h3{
+  margin:0 0 12px 0;
+}
+section{}
+}/**/
+/**/---------------------------------------------------
+
+/* Formularios: márgenes/padding simples */
+form{ margin: 12px 0; }
+label{ display: block; margin: 8px 0 4px; }
+input[type="text"],
+input[type="email"],
+textarea{
+  width: 100%;
+  padding: 10px;
+  margin: 0 0 10px 0;
+}
+input[type="submit"]{ padding: 10px 16px; }
+
+/* ============================
+
+
+/* Footer básico */
+footer{ text-align: center; padding: 18px 0 28px; }
+footer p{ margin: 6px 0; }
+
+/* ============================
+
+============================ */
+

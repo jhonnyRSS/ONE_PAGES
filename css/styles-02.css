@@ -1,0 +1,322 @@
+/*============ESTILOS GENERALES=======================*/
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+    background-color: #e0e0e0;
+}
+
+/*=============CONTENEDOR DEL INICIO=====================*/
+.Micontenedor {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+
+}
+
+/*=======SEPARACION Y ESTILOS DE SECCIONES GENERALES==========*/
+section {
+    margin: 0 auto 80px auto;
+    padding: 40px;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/*========ESTILOS DE ENCABEZADOS========================*/
+header {
+    background-image:url("..//img/foto4.jpg");
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+header img {
+    display: block;
+    margin: 0 auto 20px auto;
+    width: 30%;
+    height: auto;
+}
+
+/*==========ESTILOS PARA EL MENU DE NAVEGACION=================*/
+#Menucito {
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+#Menucito ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#Menucito li {
+    display: inline-block;
+    margin: 0 5px;
+}
+
+#Menucito li a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    display: block;
+    background-color: #444;
+    border: 1px solid #555;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#Menucito li a:hover {
+    background-color: #555555;
+    /*========Se agranda un 5% y se eleva 5px========*/
+    transform: scale(1.05) translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/*=====ESTILOS DE LOS TITULOS H===========*/
+h1, h2, h3 {
+    text-align: center;
+    color: #555555;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 2.5em;
+    padding-top: 20px;
+}
+
+h2 {
+    font-size: 2em;
+    padding-top: 20px;
+}
+
+h3 {
+    font-size: 1.5em;
+    margin-top: 20px;
+}
+
+/* --- ESTILOS DINAMICOS PARA CADA SECCION --- */
+
+    
+[id="inicio"] .hola-01 {
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+[id="inicio"] .hola-01 p {
+    margin: 0 auto 20px auto;
+    text-align: justify;
+    width: 80%;
+    padding: 0 10px;
+}
+
+[id="inicio"] .hola-01 img {
+    display: block;
+    margin: 20px auto;
+    width: 40%;
+    height: auto;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    box-shadow: 0 2px 4px rgba(245, 40, 145, 0.16);
+}
+
+
+[id="nosotros"] .hola-01 {
+    overflow: auto;
+    margin-bottom: 20px;
+}
+
+[id="nosotros"] .hola-01 img {
+    float: left;
+    margin-right: 30px;
+    margin-bottom: 20px;
+    width: 45%;
+    height: auto;
+    border: 1px solid #cccccc;
+    box-shadow: 0 2px 4px rgba(245, 40, 145, 0.16);
+}
+
+[id="nosotros"] .hola-01 p {
+    text-align: justify;
+    margin-left: 50%;
+    margin-bottom: 20px;
+}
+
+/* Sección de videos: centrada */
+[id="videos"] .hola-02 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+[id="videos"] .hola-03 table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+[id="videos"] .hola-03 td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+[id="videos"] video {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Sección de podcast: alineación a la izquierda */
+[id="podcast"] ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+}
+
+[id="podcast"] li {
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #dddddd;
+    background-color: #fafafa;
+    text-align: left;
+}
+
+/* Sección de reseñas: centrada */
+[id="cuentos"] p {
+    text-align: center;
+}
+
+[id="cuentos"] marquee {
+    margin: 20px auto;
+    border: 1px solid #cccccc;
+    padding: 10px;
+    background-color: #f0f0f0;
+    width: 90%;
+    display: block;
+}
+
+/* Sección de redes sociales: bloques centrados con texto a la izquierda */
+[id="redes"] {
+    padding-top: 20px;
+    text-align: center;
+}
+
+[id="redes"] div {
+    display: inline-block;
+    width: 28%;
+    vertical-align: top;
+    margin: 0 2% 30px 2%;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #fafafa;
+    text-align: left;
+}
+/* Efecto al pasar el cursor */
+[id="redes"] div:hover {
+    transform: scale(1.05) translateY(-5px); /* Se agranda un 5% y se eleva 5px */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Sombra más pronunciada */
+}
+
+[id="redes"] img {
+    width: 80px;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px auto;
+}
+
+/* Sección de contacto: centrada, lista a la izquierda */
+[id="contacto"] .hola-01 {
+    text-align: center;
+}
+
+[id="contacto"] ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto 20px auto;
+    text-align: left;
+    width: fit-content;
+}
+
+[id="contacto"] li {
+    margin-bottom: 10px;
+}
+
+[id="contacto"] iframe {
+    width: 100%;
+    display: block;
+    margin: 10px auto;
+}
+
+/* Estilos para el formulario de contacto */
+[id="contacto"] form {
+    width: 90%;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #cccccc;
+    background-color: #fafafa;
+    text-align: center;
+}
+
+[id="contacto"] form label {
+    display: block;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+[id="contacto"] form input, [id="contacto"] form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+[id="contacto"] input[type="submit"] {
+    background-color: #333333;
+    color: #fff;
+    cursor: pointer;
+    border: none;
+}
+
+[id="contacto"] input[type="submit"]:hover {
+    background-color: #555555;
+}
+
+/* Estilos para el pie de página */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333333;
+    color: #ffffff;
+    margin-top: 80px;
+}
+/*Practica con el boton*/
+/* Estilos para el botón ancla, siempre visible */
+.boton-ancla {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: block;
+    width: 50px;
+    height: 50px;
+    background-color: #333333;
+    color: #ffffff;
+    text-align: center;
+    line-height: 50px; /* Centra verticalmente el texto */
+    font-size: 2em;
+    border-radius: 50%; /* Lo hace redondo */
+    text-decoration: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.boton-ancla:hover {
+    background-color: #555555;
+    transform: scale(1.1);
+}
